@@ -6,12 +6,6 @@ This project investigates gender-based bias in machine learning models used for 
 
 The objective is to develop an equitable early-warning system that helps educational institutions identify students requiring academic support while minimising algorithmic discrimination.
 
-## Academic Information
-
-- **Module:** M515 – Ethical Issues for AI
-- **University:** GISMA University of Applied Sciences
-- **Author:** Krishna Vamsy Gaddam
-- **Project Type:** Individual Assessment
 
 ## Objectives
 
@@ -144,5 +138,3 @@ Continuous fairness monitoring is essential to identify emerging disparities and
 - Monitor long-term student retention and intervention effectiveness.
 
 ---
-
-Developed as part of the M515 – Ethical Issues for AI module at GISMA University of Applied Sciences.
